@@ -27,10 +27,6 @@ const clap = b.dependency("clap_zig", .{});
 your_module.addImport("clap", clap.module("clap_zig"));
 ```
 
-## Usage
-
-See the minimal gain example: [hello-clap-zig](https://github.com/szkkng/hello-clap-zig)
-
 ## License
 
 MIT.
