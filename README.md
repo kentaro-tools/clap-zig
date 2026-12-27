@@ -13,7 +13,7 @@ Draft headers are not supported.
 Add clap-zig as a dependency:
 
 ```bash
-zig fetch --save git+https://github.com/szkkng/clap-zig#zig-0.17.x
+zig fetch --save git+https://github.com/kentaro-tools/clap-zig#zig-0.17.x
 ```
 
 Import the `clap_zig` module in your `build.zig`:
